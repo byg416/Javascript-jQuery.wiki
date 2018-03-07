@@ -171,7 +171,7 @@ $("input[name != 'newsletter]'")
 $("input[name^='news']")
 
 //id속성을 가지고 있는 <input>엘리먼트에 name의 속성값 끝나는 부분이 man인것 획득
-$(input[id][name$='man']")
+$("input[id][name$='man']")
 
 //div하위에 span엘리먼트가 여러개 있을 경우, div엘리먼트의 하위 span엘리먼트의 첫번째 획득. 그리고 그곳에 마우스 오버시 이벤트를 준다. 마우스 오버와 떠날때의 이벤트를 정의
 $( "div span:first-child" ).hover(function() {
