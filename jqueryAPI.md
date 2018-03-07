@@ -2,7 +2,7 @@
 ```javascript
 $("*")
 '''
-
+```javascript
 //현재 HTML 엘리먼트를 획득
 $(this)
 
