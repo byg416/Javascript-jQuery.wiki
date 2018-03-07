@@ -102,7 +102,7 @@ $("td:gt(4)")
 $(":header")
 
 //<div>엘리먼트에 lang의 값이 ts인것을 획득
-$("div:lang(ts))
+$("div:lang(ts)")
 
 //<tr>엘리먼트의 마지막 로우 획득
 $("tr:lat")
