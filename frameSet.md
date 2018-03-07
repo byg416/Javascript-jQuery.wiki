@@ -28,6 +28,9 @@
 </html>
 ```
 
+
+
+
 아래의 sg_report_main.jsp는 호출 URL을 숨기기위한 용도로 사용하는 외부 framseSet.
 # sg_report_main.jsp
 ```jsp
