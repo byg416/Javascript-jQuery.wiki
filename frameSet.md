@@ -1,4 +1,4 @@
-```html
+```jsp
 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%><!doctype html">
 <html>
 	<head>
@@ -25,7 +25,7 @@
 		<input type="button" id="sgBtn" onclick="openSgReport();" value="상권도"/> 
 	</body>
 </html>
-```
+
 
 
 
@@ -34,9 +34,9 @@
 <frameset rows="100%">
 <frame src="sg_report_list.jsp" name="bottom">
 </frameset> 
+```
 
-
-
+```javascript
 <!-- sg_report_list.jsp -->
 	$(document).ready(function(){
 		
@@ -50,3 +50,4 @@
 		loadHistory.show();
 		$(".newRegBtn").click(newWrite);
 	});
+```
