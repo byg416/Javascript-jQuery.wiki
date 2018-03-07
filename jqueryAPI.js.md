@@ -138,12 +138,12 @@ HTML
 //<input>엘리먼트의 name의 값에 man이 포함되어 있다면 획득 -> 첫번쨰, 두번쨰, 세번쨰 획득
 JS
 $( "input[name*='man']" )
-```html
+
 <input name="man-news">
 <input name="milkman">
 <input name="letterman2">
 <input name="newmilk">
-```
+
 //<input>엘리먼트의 name의 값이 'man'이라는 단일 텍스트가 있다면 획득 -> 두번쨰 획득
 JS
 $( "input[name~='man']" )
