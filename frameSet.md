@@ -1,3 +1,4 @@
+# map.jsp
 ```jsp
 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%><!doctype html">
 <html>
@@ -28,9 +29,8 @@
 ```
 
 아래의 sg_report_main.jsp는 호출 URL을 숨기기위한 용도로 사용하는 외부 framseSet.
-
+# sg_report_main.jsp
 ```jsp
-<!-- sg_report_main.jsp -->
 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 <frameset rows="100%">
 <frame src="sg_report_list.jsp" name="bottom">
@@ -38,7 +38,7 @@
 ```
 
 호출받는 페이지에서 부모뷰를 얻어서 특정 아이디의 값을 얻어온다.
-
+# sg_report_list.js
 ```javascript
 <!-- sg_report_list.jsp -->
 	$(document).ready(function(){
