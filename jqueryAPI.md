@@ -613,4 +613,7 @@ $("#selectNewDoro option:contains('"+selectNewDoroNm+"')").attr("selected", "sel
 
 //인덱스 값으로 셀렉트박스 값 가져오기
 $("#selectNewDoro option:eq(0)").text();
+
+//스크롤 맨위로 이동
+$(".scroll").scrollTop(0);
 ```
