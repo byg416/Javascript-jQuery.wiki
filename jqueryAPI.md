@@ -617,3 +617,25 @@ $("#selectNewDoro option:eq(0)").text();
 //스크롤 맨위로 이동
 $(".scroll").scrollTop(0);
 ```
+
+```javascript
+//객체를 배열에 넣기
+//객체 배열 생성
+var chartDataArr = new Array();
+for(var i = 0; i < data.Rpt03010205.length; i++){
+	
+	var chartDataObj = {
+			stdrAge : 0,
+			movPopRelimp : 0,
+			selngPopRelimp : 0,
+			styPopRelimp : 0
+	};
+	
+	chartDataObj.stdrAge = data.Rpt03010205[i].stdrAge;
+	chartDataObj.movPopRelimp = data.Rpt03010205[i].movPopRelimp;
+	chartDataObj.selngPopRelimp = data.Rpt03010205[i].selngPopRelimp;
+	chartDataObj.styPopRelimp = data.Rpt03010205[i].styPopRelimp;
+	
+	chartDataArr.push(chartDataObj);
+}
+```
