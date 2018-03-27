@@ -605,5 +605,7 @@ $(document).ajaxStop(function() {
    $('p').text('');
 })
 
+//a태그에 href 속성이 #jsAddress2인 엘리먼트에 클래스 selected를 가지고 있다면 true를 반환
+$("a[href^=#jsAddress2]").hasClass("selected")
 
 ```
