@@ -608,4 +608,9 @@ $(document).ajaxStop(function() {
 //a태그에 href 속성이 #jsAddress2인 엘리먼트에 클래스 selected를 가지고 있다면 true를 반환
 $("a[href^=#jsAddress2]").hasClass("selected")
 
+//select박스의 옵션에 특정값이 포함되어 있으면 셀렉트하여 attr 주기
+$("#selectNewDoro option:contains('"+selectNewDoroNm+"')").attr("selected", "selected");
+
+//인덱스 값으로 셀렉트박스 값 가져오기
+$("#selectNewDoro option:eq(0)").text();
 ```
