@@ -620,6 +620,9 @@ $(".scroll").scrollTop(0);
 //아이디가 selectGendMkSty 셀릭트박스 option이 selected인것의 인덱스를 획득
 //얻은 인덱스 이용하여 해당하는 셀렉트박스 위치 알 수 있음
 $("#selectGendMkSty option").index($("#selectGendMkSty option:selected"));
+
+//아이디가 test인 셀렉트박스에 선택된 옵션의 data-admiCd값을 획득
+$("#test option:selected").attr("data-admiCd");
 ```
 
 ```javascript
