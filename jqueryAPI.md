@@ -623,6 +623,9 @@ $("#selectGendMkSty option").index($("#selectGendMkSty option:selected"));
 
 //아이디가 test인 셀렉트박스에 선택된 옵션의 data-admiCd값을 획득
 $("#test option:selected").attr("data-admiCd");
+
+//현재 선택한 엘리먼트에서 부모의 부모의 부모 엘리먼트 다음번째의 id값을 획득
+$(this).parent().parent().parent().next().attr("id")
 ```
 
 ```javascript
